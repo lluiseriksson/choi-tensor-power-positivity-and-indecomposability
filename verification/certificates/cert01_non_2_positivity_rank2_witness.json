@@ -1,0 +1,69 @@
+{
+  "b_shift_weight": 0,
+  "c_shift_weight": 3,
+  "certificate": "cert01_non_2_positivity_rank2_witness",
+  "det_A": 0,
+  "matrix_A": [
+    [
+      1,
+      0,
+      -1
+    ],
+    [
+      1,
+      1,
+      0
+    ],
+    [
+      0,
+      1,
+      1
+    ]
+  ],
+  "rank_A": 2,
+  "sample_checks": [
+    {
+      "a": "0",
+      "b": "1",
+      "quadratic_form": "-6"
+    },
+    {
+      "a": "0",
+      "b": "10",
+      "quadratic_form": "-6"
+    },
+    {
+      "a": "0",
+      "b": "1000",
+      "quadratic_form": "-6"
+    },
+    {
+      "a": "0",
+      "b": "1000000",
+      "quadratic_form": "-6"
+    },
+    {
+      "a": "1/2",
+      "b": "1",
+      "quadratic_form": "-9/2"
+    },
+    {
+      "a": "1/2",
+      "b": "10",
+      "quadratic_form": "-9/2"
+    },
+    {
+      "a": "1/2",
+      "b": "1000",
+      "quadratic_form": "-9/2"
+    },
+    {
+      "a": "1/2",
+      "b": "1000000",
+      "quadratic_form": "-9/2"
+    }
+  ],
+  "status": "VERIFIED",
+  "theorem": "Theorem 1(a)",
+  "verified_points": 24
+}

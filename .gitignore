@@ -1,0 +1,9 @@
+__pycache__/
+.pytest_cache/
+*.pyc
+paper/main.aux
+paper/main.log
+paper/main.out
+paper/main.toc
+paper/main.fls
+paper/main.fdb_latexmk

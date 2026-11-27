@@ -1,0 +1,34 @@
+{
+  "certificate": "cert13_fourier_vs_dag_complementarity",
+  "dag_beats_fourier_cases": [
+    {
+      "a": "3/2",
+      "b": "10",
+      "n": 2
+    },
+    {
+      "a": "19/10",
+      "b": "100",
+      "n": 3
+    },
+    {
+      "a": "199/100",
+      "b": "1000",
+      "n": 4
+    }
+  ],
+  "fourier_beats_dag_cases": [
+    {
+      "a": "7/4",
+      "b": "1/2",
+      "n": 2
+    },
+    {
+      "a": "49/25",
+      "b": "1/10",
+      "n": 3
+    }
+  ],
+  "status": "VERIFIED",
+  "theorem": "Theorems 2 & 3 Complementarity"
+}

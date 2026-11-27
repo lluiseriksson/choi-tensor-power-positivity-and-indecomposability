@@ -1,0 +1,49 @@
+{
+  "certificate": "cert11_unconditional_no_tsp_bernoulli_bound",
+  "status": "VERIFIED",
+  "theorem": "Theorem 3(c)",
+  "verified_bernoulli_bounds": [
+    {
+      "R_minus_1": "360/1369",
+      "a": "5/4",
+      "b": "10",
+      "n_bernoulli_bound": 4,
+      "n_min_exact": 3
+    },
+    {
+      "R_minus_1": "18/25",
+      "a": "3/2",
+      "b": "3",
+      "n_bernoulli_bound": 3,
+      "n_min_exact": 3
+    },
+    {
+      "R_minus_1": "60/361",
+      "a": "3/2",
+      "b": "10",
+      "n_bernoulli_bound": 9,
+      "n_min_exact": 7
+    },
+    {
+      "R_minus_1": "24/49",
+      "a": "7/4",
+      "b": "2",
+      "n_bernoulli_bound": 6,
+      "n_min_exact": 4
+    },
+    {
+      "R_minus_1": "40/507",
+      "a": "7/4",
+      "b": "10",
+      "n_bernoulli_bound": 28,
+      "n_min_exact": 16
+    },
+    {
+      "R_minus_1": "150/2401",
+      "a": "19/10",
+      "b": "5",
+      "n_bernoulli_bound": 43,
+      "n_min_exact": 23
+    }
+  ]
+}

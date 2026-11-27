@@ -1,0 +1,83 @@
+{
+  "certificate": "cert10_fourier_n_copy_collapse_schedule",
+  "collapse_schedule": [
+    {
+      "a": "1",
+      "b": "1",
+      "min_collapse_n": 2
+    },
+    {
+      "a": "1",
+      "b": "100",
+      "min_collapse_n": 2
+    },
+    {
+      "a": "5/4",
+      "b": "5",
+      "min_collapse_n": 2
+    },
+    {
+      "a": "5/4",
+      "b": "10",
+      "min_collapse_n": 3
+    },
+    {
+      "a": "5/4",
+      "b": "20",
+      "min_collapse_n": 5
+    },
+    {
+      "a": "3/2",
+      "b": "2",
+      "min_collapse_n": 2
+    },
+    {
+      "a": "3/2",
+      "b": "3",
+      "min_collapse_n": 3
+    },
+    {
+      "a": "3/2",
+      "b": "5",
+      "min_collapse_n": 4
+    },
+    {
+      "a": "3/2",
+      "b": "10",
+      "min_collapse_n": 7
+    },
+    {
+      "a": "3/2",
+      "b": "20",
+      "min_collapse_n": 12
+    },
+    {
+      "a": "7/4",
+      "b": "1",
+      "min_collapse_n": 3
+    },
+    {
+      "a": "7/4",
+      "b": "2",
+      "min_collapse_n": 4
+    },
+    {
+      "a": "7/4",
+      "b": "5",
+      "min_collapse_n": 9
+    },
+    {
+      "a": "9/5",
+      "b": "5",
+      "min_collapse_n": 11
+    },
+    {
+      "a": "19/10",
+      "b": "5",
+      "min_collapse_n": 23
+    }
+  ],
+  "points_certified": 15,
+  "status": "VERIFIED",
+  "theorem": "Theorem 3(c)"
+}

@@ -1,0 +1,7 @@
+{
+  "boundary_tight_at_111": true,
+  "certificate": "cert14_extremal_choi_1copy_positivity_and_non2pos",
+  "grid_points_verified_psd": 125,
+  "status": "VERIFIED",
+  "theorem": "Choi (1975) Baseline Verification"
+}

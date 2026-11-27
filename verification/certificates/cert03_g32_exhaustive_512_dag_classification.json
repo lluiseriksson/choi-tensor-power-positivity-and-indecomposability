@@ -1,0 +1,48 @@
+{
+  "canonical_S2": [
+    [
+      0,
+      2
+    ],
+    [
+      2,
+      0
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      1,
+      1
+    ]
+  ],
+  "certificate": "cert03_g32_exhaustive_512_dag_classification",
+  "dag_counts_by_size": {
+    "0": 1,
+    "1": 9,
+    "2": 36,
+    "3": 75,
+    "4": 63,
+    "5": 0,
+    "6": 0,
+    "7": 0,
+    "8": 0,
+    "9": 0
+  },
+  "max_dag_size": 4,
+  "optimal_3vertex_dag_count": 36,
+  "optimal_3vertex_threshold_bracket": [
+    "1543689/1000000",
+    "154369/100000"
+  ],
+  "optimal_4vertex_dag_count": 18,
+  "optimal_4vertex_threshold_bracket": [
+    "171298487/100000000",
+    "21412311/12500000"
+  ],
+  "status": "VERIFIED",
+  "theorem": "Theorem 2(b)",
+  "total_dags": 184,
+  "total_subsets_checked": 512
+}

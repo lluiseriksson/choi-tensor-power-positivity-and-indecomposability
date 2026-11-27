@@ -1,0 +1,123 @@
+{
+  "all_n_SB_block_checks": [
+    {
+      "SB_block_min_eigenvalue": "-1",
+      "a": "1",
+      "b": "1",
+      "n": 1,
+      "num_subsets_2_to_n": 2
+    },
+    {
+      "SB_block_min_eigenvalue": "-1/2",
+      "a": "3/2",
+      "b": "5",
+      "n": 1,
+      "num_subsets_2_to_n": 2
+    },
+    {
+      "SB_block_min_eigenvalue": "-1/10",
+      "a": "19/10",
+      "b": "100",
+      "n": 1,
+      "num_subsets_2_to_n": 2
+    },
+    {
+      "SB_block_min_eigenvalue": "-1",
+      "a": "1",
+      "b": "1",
+      "n": 2,
+      "num_subsets_2_to_n": 4
+    },
+    {
+      "SB_block_min_eigenvalue": "-5/2",
+      "a": "3/2",
+      "b": "5",
+      "n": 2,
+      "num_subsets_2_to_n": 4
+    },
+    {
+      "SB_block_min_eigenvalue": "-10",
+      "a": "19/10",
+      "b": "100",
+      "n": 2,
+      "num_subsets_2_to_n": 4
+    },
+    {
+      "SB_block_min_eigenvalue": "-1",
+      "a": "1",
+      "b": "1",
+      "n": 3,
+      "num_subsets_2_to_n": 8
+    },
+    {
+      "SB_block_min_eigenvalue": "-25/2",
+      "a": "3/2",
+      "b": "5",
+      "n": 3,
+      "num_subsets_2_to_n": 8
+    },
+    {
+      "SB_block_min_eigenvalue": "-1000",
+      "a": "19/10",
+      "b": "100",
+      "n": 3,
+      "num_subsets_2_to_n": 8
+    },
+    {
+      "SB_block_min_eigenvalue": "-1",
+      "a": "1",
+      "b": "1",
+      "n": 4,
+      "num_subsets_2_to_n": 16
+    },
+    {
+      "SB_block_min_eigenvalue": "-125/2",
+      "a": "3/2",
+      "b": "5",
+      "n": 4,
+      "num_subsets_2_to_n": 16
+    },
+    {
+      "SB_block_min_eigenvalue": "-100000",
+      "a": "19/10",
+      "b": "100",
+      "n": 4,
+      "num_subsets_2_to_n": 16
+    },
+    {
+      "SB_block_min_eigenvalue": "-1",
+      "a": "1",
+      "b": "1",
+      "n": 5,
+      "num_subsets_2_to_n": 32
+    },
+    {
+      "SB_block_min_eigenvalue": "-625/2",
+      "a": "3/2",
+      "b": "5",
+      "n": 5,
+      "num_subsets_2_to_n": 32
+    },
+    {
+      "SB_block_min_eigenvalue": "-10000000",
+      "a": "19/10",
+      "b": "100",
+      "n": 5,
+      "num_subsets_2_to_n": 32
+    }
+  ],
+  "c_set_zero_diagonal_indices": [
+    2,
+    3,
+    7
+  ],
+  "certificate": "cert02_all_n_pt_indecomposability",
+  "choi_1copy_inertia_at_3_2_5": {
+    "neg": 1,
+    "pos": 5,
+    "zero": 3
+  },
+  "status": "VERIFIED",
+  "theorem": "Theorem 1(b)",
+  "z3_swap_pairs_checked": 6
+}

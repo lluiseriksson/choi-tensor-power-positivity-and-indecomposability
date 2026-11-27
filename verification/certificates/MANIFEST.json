@@ -1,0 +1,73 @@
+{
+  "author": "Lluis Eriksson",
+  "certificate_count": 16,
+  "certificates": [
+    {
+      "file": "cert01_non_2_positivity_rank2_witness.json",
+      "sha256": "f59a308922540295a3cd92fcd005427135d7d56806afe27f019ad6b6fb3c49b3"
+    },
+    {
+      "file": "cert02_all_n_pt_indecomposability.json",
+      "sha256": "4c8a7017e4b930e7d4eb92ca124e207dbc50983f05d3109e0826ad8ef3ddaa65"
+    },
+    {
+      "file": "cert03_g32_exhaustive_512_dag_classification.json",
+      "sha256": "53c2da22ed5b9dec45e13908d32fbfd437a012967327b4311f0f3bffa93befd3"
+    },
+    {
+      "file": "cert04_dag_S2_exact_quartic_and_ldlt.json",
+      "sha256": "8a070d785e2de704a6276b22020a7e9675a779eb1761bdf067e87caeb09256ba"
+    },
+    {
+      "file": "cert05_dag_S3_8vertex_exact_ldlt.json",
+      "sha256": "fdc4010ae0b720379c41de6b49c58ad0234e4d245e578d5010ac81b5f9ae507f"
+    },
+    {
+      "file": "cert06_dag_S4_16vertex_exact_ldlt.json",
+      "sha256": "7eafe24f7eea3bfa2c11af891bf70983c7a7aee0e42f15b1eda89aef54efd3e4"
+    },
+    {
+      "file": "cert07_boolean_subcube_limit_exact.json",
+      "sha256": "1c158304c940c1df80144578c63d0079b6f9ab10e671f81204d2fda5392e8a61"
+    },
+    {
+      "file": "cert08_fourier_2copy_eisenstein_exact_ldlt.json",
+      "sha256": "05ec674ee123ab7fee7401044ceb3e160802cb750187f09798708761bbfa30ce"
+    },
+    {
+      "file": "cert09_fourier_2copy_exact_thresholds.json",
+      "sha256": "1e0ce5adb07938877112c6c64b0cf5224182170f748f3bf32b861f858ff99ed9"
+    },
+    {
+      "file": "cert10_fourier_n_copy_collapse_schedule.json",
+      "sha256": "1379fe9fcc10c9a7b54eafb61739b62025c90e3b0df3b9d89e28bc72fca65dcf"
+    },
+    {
+      "file": "cert11_unconditional_no_tsp_bernoulli_bound.json",
+      "sha256": "bd5316c1ffc2cb61b16e1c5ce47cd3d5ce12d8af331de66c72885996780e9bdb"
+    },
+    {
+      "file": "cert12_interior_c_positive_exact_eisenstein_collapse.json",
+      "sha256": "ce3dbce84be498c6e80985dfcc57dabb2b52cb9c9317d1ab99c5596a3403b430"
+    },
+    {
+      "file": "cert13_fourier_vs_dag_complementarity.json",
+      "sha256": "b2da6a5fd8963f4020a33464788e1516c93ce4bcd529efce358e17ed4a6138db"
+    },
+    {
+      "file": "cert14_extremal_choi_1copy_positivity_and_non2pos.json",
+      "sha256": "1ef96b358080beb5285e6af24800e7fe8756964839c778fdcec1f271821a2189"
+    },
+    {
+      "file": "cert15_asymptotic_slope_exact_bounds.json",
+      "sha256": "ceedf2744e5f517391859e19f2627301f6fa14a339b411650f3e483b9b0c0c33"
+    },
+    {
+      "file": "cert16_cross_check_full_matrix_vs_closed_form.json",
+      "sha256": "6d48abf974c17f032a8fe2e1fdd0d35c6996f99e87c614a0215fe5e3f900fae5"
+    }
+  ],
+  "paper": "paper121-choi-tensor-power-positivity-and-indecomposability",
+  "standard": "AIRR-FOUNDER-1.0",
+  "zero_float_policy": "pure int and Fraction stdlib only"
+}

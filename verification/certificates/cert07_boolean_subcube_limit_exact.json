@@ -1,0 +1,39 @@
+{
+  "certificate": "cert07_boolean_subcube_limit_exact",
+  "status": "VERIFIED",
+  "subcube_checks": [
+    {
+      "min_eig_at_1_2": "-1/2",
+      "min_eig_at_3_2": "1/2",
+      "n": 1,
+      "neg_at_0.999": 1,
+      "pd_at_1.001": true,
+      "size": 2
+    },
+    {
+      "min_eig_at_1_2": "-3/4",
+      "min_eig_at_3_2": "1/4",
+      "n": 2,
+      "neg_at_0.999": 2,
+      "pd_at_1.001": true,
+      "size": 4
+    },
+    {
+      "min_eig_at_1_2": "-9/8",
+      "min_eig_at_3_2": "1/8",
+      "n": 3,
+      "neg_at_0.999": 4,
+      "pd_at_1.001": true,
+      "size": 8
+    },
+    {
+      "min_eig_at_1_2": "-27/16",
+      "min_eig_at_3_2": "1/16",
+      "n": 4,
+      "neg_at_0.999": 8,
+      "pd_at_1.001": true,
+      "size": 16
+    }
+  ],
+  "theorem": "Theorem 2(d)"
+}

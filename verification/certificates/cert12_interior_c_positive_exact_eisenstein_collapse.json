@@ -1,0 +1,62 @@
+{
+  "certificate": "cert12_interior_c_positive_exact_eisenstein_collapse",
+  "interior_indecomposable_failures": [
+    {
+      "a": "1",
+      "a_plus_b_plus_c": "21/10",
+      "b": "1",
+      "c": "1/10",
+      "eisenstein_9x9_neg_count": 1,
+      "eisenstein_9x9_neg_value": "-149077/5601726",
+      "four_bc": "2/5",
+      "is_1copy_positive_and_indecomposable": true,
+      "two_minus_a_sq": "1"
+    },
+    {
+      "a": "1",
+      "a_plus_b_plus_c": "61/20",
+      "b": "2",
+      "c": "1/20",
+      "eisenstein_9x9_neg_count": 1,
+      "eisenstein_9x9_neg_value": "-29400222628097883/1611324677152720",
+      "four_bc": "2/5",
+      "is_1copy_positive_and_indecomposable": true,
+      "two_minus_a_sq": "1"
+    },
+    {
+      "a": "3/2",
+      "a_plus_b_plus_c": "63/25",
+      "b": "1",
+      "c": "1/50",
+      "eisenstein_9x9_neg_count": 1,
+      "eisenstein_9x9_neg_value": "-10215148000887371/6136084727351975",
+      "four_bc": "2/25",
+      "is_1copy_positive_and_indecomposable": true,
+      "two_minus_a_sq": "1/4"
+    },
+    {
+      "a": "1",
+      "a_plus_b_plus_c": "401/100",
+      "b": "3",
+      "c": "1/100",
+      "eisenstein_9x9_neg_count": 1,
+      "eisenstein_9x9_neg_value": "-20110408397123393174961/61141747320170658100",
+      "four_bc": "3/25",
+      "is_1copy_positive_and_indecomposable": true,
+      "two_minus_a_sq": "1"
+    },
+    {
+      "a": "6/5",
+      "a_plus_b_plus_c": "56/25",
+      "b": "1",
+      "c": "1/25",
+      "eisenstein_9x9_neg_count": 1,
+      "eisenstein_9x9_neg_value": "-299617415641/275630111375",
+      "four_bc": "4/25",
+      "is_1copy_positive_and_indecomposable": true,
+      "two_minus_a_sq": "16/25"
+    }
+  ],
+  "status": "VERIFIED",
+  "theorem": "Theorem 3(d)"
+}

@@ -1,0 +1,43 @@
+{
+  "certificate": "cert09_fourier_2copy_exact_thresholds",
+  "exact_brackets": [
+    {
+      "P2_at_b_hi_sign": 1,
+      "P2_at_b_lo_sign": -1,
+      "a": "11/10",
+      "b_hi": "1460167/100000",
+      "b_lo": "730083/50000"
+    },
+    {
+      "P2_at_b_hi_sign": 1,
+      "P2_at_b_lo_sign": -1,
+      "a": "5/4",
+      "b_hi": "67447/12500",
+      "b_lo": "21583/4000"
+    },
+    {
+      "P2_at_b_hi_sign": 1,
+      "P2_at_b_lo_sign": -1,
+      "a": "3/2",
+      "b_hi": "10399/5000",
+      "b_lo": "207979/100000"
+    },
+    {
+      "P2_at_b_hi_sign": 1,
+      "P2_at_b_lo_sign": -1,
+      "a": "7/4",
+      "b_hi": "78391/100000",
+      "b_lo": "7839/10000"
+    },
+    {
+      "P2_at_b_hi_sign": 1,
+      "P2_at_b_lo_sign": -1,
+      "a": "19/10",
+      "b_hi": "3489/12500",
+      "b_lo": "27911/100000"
+    }
+  ],
+  "status": "VERIFIED",
+  "theorem": "Theorem 3(a,b)",
+  "total_collapse_a_le_1_points": 20
+}

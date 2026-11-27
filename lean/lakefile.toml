@@ -1,0 +1,7 @@
+name = "choi_tensor_power_positivity"
+version = "0.1.0"
+defaultTargets = ["ChoiTensorPowerPositivity"]
+
+[[lean_lib]]
+name = "ChoiTensorPowerPositivity"
+roots = ["ChoiTensorPowerPositivity"]

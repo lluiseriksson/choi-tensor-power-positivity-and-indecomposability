@@ -1,0 +1,62 @@
+{
+  "certificate": "cert08_fourier_2copy_eisenstein_exact_ldlt",
+  "ring": "Q(omega), omega^2 + omega + 1 = 0",
+  "status": "VERIFIED",
+  "theorem": "Theorem 3(a,b)",
+  "verified_9x9_eisenstein_cases": [
+    {
+      "a": "1",
+      "b": "1",
+      "eisenstein_neg_value": "-2",
+      "inertia_neg": 1,
+      "inertia_pos": 7,
+      "inertia_zero": 1,
+      "t": "2"
+    },
+    {
+      "a": "1",
+      "b": "6",
+      "eisenstein_neg_value": "-3672/37",
+      "inertia_neg": 1,
+      "inertia_pos": 8,
+      "inertia_zero": 0,
+      "t": "10"
+    },
+    {
+      "a": "1",
+      "b": "100",
+      "eisenstein_neg_value": "-95592667392222/27282361",
+      "inertia_neg": 1,
+      "inertia_pos": 8,
+      "inertia_zero": 0,
+      "t": "200"
+    },
+    {
+      "a": "3/2",
+      "b": "2",
+      "eisenstein_neg_value": "-33913915651/455133535",
+      "inertia_neg": 1,
+      "inertia_pos": 8,
+      "inertia_zero": 0,
+      "t": "20"
+    },
+    {
+      "a": "5/4",
+      "b": "5",
+      "eisenstein_neg_value": "-13365258663295/94098041412",
+      "inertia_neg": 1,
+      "inertia_pos": 8,
+      "inertia_zero": 0,
+      "t": "20"
+    },
+    {
+      "a": "7/4",
+      "b": "3/4",
+      "eisenstein_neg_value": "-25322470152057/440682099592",
+      "inertia_neg": 1,
+      "inertia_pos": 8,
+      "inertia_zero": 0,
+      "t": "20"
+    }
+  ]
+}
